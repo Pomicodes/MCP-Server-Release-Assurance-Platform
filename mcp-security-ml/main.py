@@ -1,5 +1,9 @@
+import pandas as pd
+
+
 def main():
-    print("Hello from mcp-security-ml!")
+    dataset = pd.read_csv('dataset/apachejit_total.csv')
+    print(dataset.columns)
 
 
 if __name__ == "__main__":
